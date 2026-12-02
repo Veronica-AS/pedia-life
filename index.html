@@ -776,9 +776,10 @@ details.casa textarea{width:100%;font:inherit}
       <li><b>Infusiones:</b> regla del 6 y del 0.6, ajustadas a la concentración máxima de Taketomo (pediatría) o NeoFax (neonatos).</li>
     </ul>
     <h3>Revisión</h3>
-    <p>Última revisión del contenido: 30 de noviembre de 2026. Versión de la página: 2026.11.30b.</p>
+    <p>Última revisión del contenido: 2 de diciembre de 2026. Versión de la página: 2026.12.02.</p>
     <h3>Cambios</h3>
     <ul class="cambios">
+      <li><b>2026.12.02</b> · Se unieron fichas que estaban repetidas: penicilina G benzatínica (ahora con el esquema del Harriet Lane y el de sífilis congénita de NeoFax), vitamina A (sarampión y prematuros), vitamina C y ácido aminocaproico. En paro, las descargas siguientes indican el tope de 200 J.</li>
       <li><b>2026.11.30b</b> · «Aprende»: 17 perlas, casos y tarjetas nuevas (asma, bronquiolitis, sepsis, anemia, influenza, seguridad y guardia) y filtro por tema. Los textos de «Aprende» y de la hoja para padres ya no llevan la etiqueta de borrador.</li>
       <li><b>2026.11.30</b> · «Aprende»: los ejemplos ya no llevan la etiqueta de borrador.</li>
       <li><b>2026.11.29f</b> · Hoja del paciente: revisor de interacciones entre los medicamentos agregados (262 pares clínicamente importantes del Taketomo 18.ª ed., aprobados por grupo de riesgo), en pantalla y en el PDF.</li>
@@ -858,7 +859,7 @@ details.casa textarea{width:100%;font:inherit}
     </div>
     <div class="fbrow" id="fbrow"><span>¿Encontraste un error o tienes una sugerencia?</span><a class="fbbtn" id="fbfoot" href="#" target="_blank" rel="noopener">Escríbeme</a></div>
     <nav class="lglinks" aria-label="Información legal"><a href="#referencias">Referencias y metodología</a><a href="#privacidad">Aviso de privacidad</a><a href="#terminos">Términos de uso</a></nav>
-    <p class="fupd">Última actualización del contenido: 30 de noviembre de 2026. · <span id="pver" data-v="2026.11.30b">Versión 2026.11.30b</span></p>
+    <p class="fupd">Última actualización del contenido: 2 de diciembre de 2026. · <span id="pver" data-v="2026.12.02">Versión 2026.12.02</span></p>
   </footer>
 </div>
 
@@ -2453,10 +2454,12 @@ N({id:'alteplasa',n:'Alteplasa (tPA)',g:'Hematología',alias:'activase actilyse 
  reg:[{p:'ambos',i:'Catéter venoso central ocluido',v:'Instilación en el catéter',t:'fijo',txt:'Instilar a 1 mg/mL un volumen = 110% del volumen interno del lumen (máx. 2 mg en 2 mL). Si no funciona en 120 min, repetir una vez. En ≤10 kg se ha usado 0.5 mg diluido en SN al volumen del catéter.',s:'NeoFax'}],
  adm:'Instilar sin forzar; dejar 30–120 min y aspirar. Para trombólisis sistémica, por protocolo con hematología.',dil:'Reconstituir a 1 mg/mL con agua estéril; no agitar.',
  ra:'Sangrado (incluida hemorragia intracraneal), embolización, reacciones alérgicas.',ci:'Sangrado activo, cirugía o HIV reciente, coagulopatía grave.',vig:'Signos de sangrado, fibrinógeno, plaquetas (trombólisis).'});
-N({id:'acido-aminocaproico',n:'Ácido aminocaproico',g:'Hematología',alias:'amicar antifibrinolitico ecmo',pres:['Frasco 250 mg/mL'],
- ind:'Profilaxis de hemorragia en ECMO; sangrado por fibrinólisis.',
- reg:[{p:'neo',i:'Profilaxis de hemorragia en ECMO – carga',v:'IV',t:'d',u:'mg',min:100,max:100,f:'Dosis única, luego infusión',s:'NeoFax'},{p:'neo',i:'ECMO – infusión',v:'IV infusión continua',t:'infh',u:'mg/kg/h',min:30,max:30,mez:{mg:1000,ml:50},n:'72 h o más si persiste el sangrado.',s:'NeoFax'}],
- adm:'No administrar rápido sin diluir.',dil:'Diluir a 16–20 mg/mL en SN o SG5%.',ra:'Trombosis, lesión renal, convulsiones, hipotensión con infusión rápida, miopatía.',ci:'CID activa, hematuria de vías altas.',vig:'Sangrado, creatinina, CK.',
+N({id:'acido-aminocaproico',n:'Ácido aminocaproico',g:'Hematología',alias:'amicar antifibrinolitico ecmo hemofilia',pres:['Frasco 250 mg/mL','Tabletas 500 mg'],
+ ind:'Profilaxis de hemorragia en ECMO; sangrado por hiperfibrinólisis, sangrado en cirugía cardiaca, hemofilia (cavidad oral).',
+ reg:[{p:'neo',i:'Profilaxis de hemorragia en ECMO – carga',v:'IV',t:'d',u:'mg',min:100,max:100,f:'Dosis única, luego infusión',s:'NeoFax'},{p:'neo',i:'ECMO – infusión',v:'IV infusión continua',t:'infh',u:'mg/kg/h',min:30,max:30,mez:{mg:1000,ml:50},n:'72 h o más si persiste el sangrado.',s:'NeoFax'},
+  {p:'ped',i:'Carga',v:'IV/VO',t:'d',u:'mg',min:100,max:200,f:'Dosis única (IV en 1 h)',s:'Harriet Lane 2027'},
+  {p:'ped',i:'Mantenimiento',v:'IV/VO',t:'d',u:'mg',min:50,max:100,f:'c/4–6 h (máx. 24–30 g/día)',s:'Harriet Lane 2027'}],
+ adm:'IV en infusión, no en bolo ni rápido sin diluir (hipotensión y arritmias); o VO.',dil:'Diluir a 16–20 mg/mL en SN, SG5% o Hartmann.',ra:'Trombosis, lesión renal, convulsiones, hipotensión y arritmias con infusión rápida, náusea, diarrea, mialgias, miopatía y rabdomiólisis, disfunción plaquetaria.',ci:'CID activa, hematuria de vías altas.',vig:'Sangrado, signos de trombosis, creatinina (reducir 75% en oliguria), CK en uso prolongado.',renal:1,
  conc:[['Frasco 250 mg/mL',250,'mg','iny']],dilx:{c:20,cu:'mg',sol:'SN o SG5%',t:'pasar en 60 min',isol:'SN o SG5%'}});
 N({id:'anfotericina',n:'Anfotericina B (convencional, liposomal, complejo lipídico)',g:'Antifúngicos',alias:'anfotericina ambisome abelcet fungizone candidiasis',pres:['Desoxicolato 50 mg','Liposomal 50 mg','Complejo lipídico 5 mg/mL'],
  ind:'Infecciones fúngicas invasivas (candidiasis diseminada, incluida SNC), infecciones por hongos resistentes a azoles.',
@@ -2477,11 +2480,6 @@ N({id:'arginina',n:'Arginina (clorhidrato)',g:'Endocrinología',alias:'arginina 
  ind:'Hiperamonemia aguda por trastornos del ciclo de la urea (junto con fenilacetato/benzoato de sodio).',
  reg:[{p:'neo',i:'Hiperamonemia sin diagnóstico definitivo – carga',v:'IV central',t:'d',u:'mg',min:600,max:600,f:'En 90–120 min, luego la misma dosis en 24 h',n:'Junto con fenilacetato de sodio 250 mg/kg y benzoato de sodio 250 mg/kg. En deficiencia conocida de CPS, OTC o NAGS: 200 mg/kg.',s:'NeoFax'}],
  adm:'Por vía central. Coordinar con genética/metabolismo.',dil:'Diluir con el fenilacetato/benzoato en 25–35 mL/kg de SG10%.',ra:'Acidosis metabólica hiperclorémica, hiperpotasemia, extravasación con necrosis.',ci:'Deficiencia de arginasa.',vig:'Amonio, gasometría, Cl, K.',conc:[['Arginina 10% (100 mg/mL)',100,'mg','iny']]});
-N({id:'vitamina-c',n:'Ácido ascórbico (vitamina C)',g:'Endocrinología',alias:'vitamina c',pres:['Ampolleta 500 mg/5 mL; multivitamínico IV'],
- ind:'Requerimiento nutricional (enteral o NPT), escorbuto.',
- reg:[{p:'neo',i:'Prematuro – enteral',v:'VO',t:'dia',u:'mg',min:18,max:24,div:1,f:'Diario',s:'NeoFax'},{p:'neo',i:'Prematuro – NPT',v:'IV',t:'dia',u:'mg',min:15,max:25,div:1,f:'Diario en la NPT',s:'NeoFax'},
-  {p:'neo',i:'Término',v:'VO/IV',t:'fijo',txt:'Ingesta adecuada 40 mg/día VO; en NPT 80 mg/día IV.',s:'NeoFax'}],
- adm:'IV diluido en volumen grande; evitar infusión rápida.',dil:'Diluir en SN o SG.',ra:'Mareo o lipotimia con infusión rápida; oxaluria con dosis altas.',ci:'—',vig:'—'});
 N({id:'aspirina',n:'Ácido acetilsalicílico (aspirina)',g:'Hematología',alias:'aspirina asa antiagregante kawasaki',pres:['Tabletas 100 mg (81 mg)'],
  ind:'Profilaxis de trombosis (shunts, cardiopatías), evento vascular cerebral recurrente, enfermedad de Kawasaki.',
  reg:[{p:'neo',i:'Antiagregante / profilaxis de trombosis',v:'VO',t:'d',u:'mg',min:1,max:5,f:'1 vez al día',n:'6–10 mg/kg/día en neonatos operados de corazón.',s:'NeoFax'},
@@ -2745,9 +2743,6 @@ F('pancuronio','Pancuronio','Intubación / relajantes','pavulon bloqueador neuro
 F('pantoprazol','Pantoprazol','Gastroenterología','ibp erge',['Frasco 40 mg IV','Tabletas 20, 40 mg'],'ERGE, úlcera, profilaxis de sangrado por estrés.',
  [{p:'neo',i:'ERGE',v:'VO',t:'fijo',txt:'2.5 mg VO 1 vez al día (prematuros y término).',s:'NeoFax'},{p:'ped',i:'IV / VO',v:'IV/VO',t:'d',u:'mg',min:1,max:1,mx:40,f:'c/24 h',s:'Referencia habitual'}],
  'VO 30 min antes de la primera toma. IV en 2–15 min.','IV: reconstituir 40 mg en 10 mL (4 mg/mL).','Anemia, estreñimiento, vómito, más infecciones.','—','—');
-F('penicilina-benzatinica','Penicilina G benzatínica','Antibióticos','benzatina sifilis faringitis fiebre reumatica',['Frasco 600 000, 1 200 000 y 2 400 000 UI'],'Sífilis congénita (asintomática con madre tratada inadecuadamente), faringitis estreptocócica, profilaxis de fiebre reumática.',
- [{p:'neo',i:'Sífilis congénita',v:'IM',t:'d',u:'UI',min:50000,max:50000,f:'Dosis única',s:'NeoFax'},{p:'ped',i:'Faringitis / fiebre reumática',v:'IM',t:'fijo',txt:'≤27 kg: 600 000 UI · >27 kg: 1 200 000 UI dosis única (profilaxis c/3–4 semanas).',s:'Referencia habitual'}],
- 'IM profunda solamente; NUNCA IV (paro, muerte).','—','Reacciones alérgicas, reacción de Jarisch-Herxheimer, dolor local.','Alergia a penicilinas.','—');
 F('penicilina-procainica','Penicilina G procaínica','Antibióticos','procainica sifilis congenita',['Frasco 400 000 / 800 000 UI'],'Sífilis congénita (alternativa).',
  [{p:'neo',i:'Sífilis congénita',v:'IM',t:'d',u:'UI',min:50000,max:50000,f:'1 vez al día por 10 días',s:'NeoFax'}],'IM profunda; nunca IV.','—','Reacciones alérgicas, reacción por procaína, abscesos estériles.','Alergia a penicilinas o procaína.','—');
 F('pentobarbital','Pentobarbital','Sedación, analgesia y neurología','barbiturico sedacion coma barbiturico',['Frasco 50 mg/mL'],'Sedación para procedimientos, estado epiléptico refractario (coma barbitúrico).',
@@ -2790,8 +2785,6 @@ F('topiramato','Topiramato','Sedación, analgesia y neurología','anticonvulsiva
  'Cápsulas espolvoreables sobre alimento blando.','—','Acidosis metabólica, litiasis renal, oligohidrosis/hipertermia, pérdida de peso, alteraciones cognitivas.','—','Bicarbonato sérico.');
 F('ursodiol','Ácido ursodesoxicólico','Gastroenterología','ursodiol colestasis',['Tabletas 250 mg (suspensión magistral)'],'Colestasis (incluida asociada a NPT), atresia de vías biliares posquirúrgica.',
  [{p:'neo',i:'Colestasis',v:'VO',t:'d',u:'mg',min:10,max:15,f:'c/12 h',s:'NeoFax'},{p:'ped',i:'Colestasis',v:'VO',t:'dia',u:'mg',min:15,max:30,div:2,f:'En 2–3 tomas',s:'Referencia habitual'}],'VO con alimento.','—','Náusea, vómito, dolor abdominal, estreñimiento.','Obstrucción biliar completa.','PFH, bilirrubinas.');
-F('vitamina-a','Vitamina A','Endocrinología','retinol displasia broncopulmonar prematuro',['Ampolleta 50 000 UI/mL'],'Prevención de displasia broncopulmonar en prematuros de muy bajo peso (deficiencia de vitamina A).',
- [{p:'neo',i:'MBPN / PEBN',v:'IM',t:'fijo',txt:'5000 UI IM 3 veces por semana durante 4 semanas.',s:'NeoFax'}],'IM con aguja 29 G y jeringa de insulina; NO IV.','—','Hipertensión intracraneal, hepatotoxicidad con dosis excesivas; precaución con dexametasona.','—','Signos de toxicidad (abombamiento de fontanela).');
 F('vitamina-e','Vitamina E','Endocrinología','tocoferol',['Gotas (según marca)'],'Suplemento en prematuros.',
  [{p:'neo',i:'Suplemento',v:'VO',t:'fijo',txt:'5–25 UI/día diluido en la toma; no dar junto con hierro.',s:'NeoFax'}],'VO con la alimentación.','—','Intolerancia alimentaria (hiperosmolar), más sepsis y ECN con dosis farmacológicas.','—','—');
 F('hb-inmunoglobulina','Inmunoglobulina anti-hepatitis B (IGHB)','Vacunas e inmunoglobulinas','hepatitis b recien nacido madre hbsag',['Frasco 0.5 mL'],'Profilaxis del recién nacido de madre HBsAg positiva o desconocida.',
@@ -3153,12 +3146,15 @@ F('nifedipino','Nifedipino','Cardiología / antihipertensivos','adalat calcioant
  [{p:'ped',i:'Urgencia hipertensiva (liberación inmediata)',v:'VO',t:'d',u:'mg',min:0.1,max:0.25,mx:10,f:'c/4–6 h PRN',n:'Riesgo de hipotensión brusca; preferir otras opciones cuando sea posible.',s:'Referencia habitual (AAP 2017 / NHBPEP)'},
   {p:'ped',i:'Hipertensión crónica (liberación prolongada)',v:'VO',t:'dia',u:'mg',min:0.25,max:0.5,div:1,mxd:120,f:'1–2 veces al día (máx. 3 mg/kg/día)',s:'Referencia habitual (AAP 2017)'}],
  'VO. Los comprimidos de liberación prolongada se tragan enteros. No administrar el contenido de la cápsula sublingual.','—','Hipotensión, taquicardia refleja, rubor, cefalea, edema.','Choque, estenosis aórtica grave; uso con inductores potentes de CYP3A4.','TA, FC.',{high:1});
-F('vitamina-a','Vitamina A','Nutrición y vitaminas','retinol sarampion xeroftalmia',['Cápsulas 50 000, 100 000, 200 000 U','Solución oral'],'Sarampión (lactantes y niños con riesgo), deficiencia de vitamina A y xeroftalmia.',
- [{p:'ped',i:'Sarampión (OMS) – dosis única, repetir al día siguiente',v:'VO',t:'fijo',txt:'<6 meses: 50 000 U · 6–11 meses: 100 000 U · ≥1 año: 200 000 U; 1 vez al día por 2 días (3.ª dosis a las 2–4 semanas si hay signos oculares).',s:T}],
- 'VO.','—','Náusea, vómito, cefalea, fontanela abombada (hipertensión intracraneal) con dosis altas; toxicidad crónica: hepatopatía, dolor óseo.','Hipervitaminosis A.','Signos de toxicidad en dosis altas repetidas.');
-F('acido-ascorbico','Ácido ascórbico (vitamina C)','Nutrición y vitaminas','vitamina c escorbuto',['Tabletas 500 mg','Ampolleta 100 mg/mL'],'Escorbuto, suplemento con hierro, metahemoglobinemia (coadyuvante).',
- [{p:'ped',i:'Escorbuto',v:'VO/IV',t:'fijo',txt:'100–300 mg/día en varias dosis por 1–3 meses.',s:T}],
- 'VO o IV lenta.','—','Diarrea, náusea, cálculos de oxalato con dosis altas, hemólisis en G6PD con dosis altas IV.','Hiperoxaluria; precaución en G6PD con dosis altas.','—');
+F('vitamina-a','Vitamina A','Nutrición y vitaminas','retinol sarampion xeroftalmia displasia broncopulmonar prematuro',['Cápsulas 50 000, 100 000, 200 000 U','Solución oral','Ampolleta 50 000 UI/mL (IM)'],'Sarampión (lactantes y niños con riesgo), deficiencia de vitamina A y xeroftalmia; prevención de displasia broncopulmonar en prematuros de muy bajo peso.',
+ [{p:'neo',i:'MBPN / PEBN',v:'IM',t:'fijo',txt:'5000 UI IM 3 veces por semana durante 4 semanas.',s:'NeoFax'},
+  {p:'ped',i:'Sarampión (OMS) – dosis única, repetir al día siguiente',v:'VO',t:'fijo',txt:'<6 meses: 50 000 U · 6–11 meses: 100 000 U · ≥1 año: 200 000 U; 1 vez al día por 2 días (3.ª dosis a las 2–4 semanas si hay signos oculares).',s:T}],
+ 'Sarampión: VO. Prematuros: IM con aguja 29 G y jeringa de insulina; NO IV.','—','Náusea, vómito, cefalea, fontanela abombada (hipertensión intracraneal) con dosis altas; toxicidad crónica: hepatopatía, dolor óseo. Precaución con dexametasona en prematuros.','Hipervitaminosis A.','Signos de toxicidad en dosis altas repetidas (abombamiento de fontanela).');
+F('acido-ascorbico','Ácido ascórbico (vitamina C)','Nutrición y vitaminas','vitamina c escorbuto',['Tabletas 500 mg','Ampolleta 100 mg/mL','Ampolleta 500 mg/5 mL; multivitamínico IV'],'Escorbuto, suplemento con hierro, metahemoglobinemia (coadyuvante); requerimiento nutricional en neonatos (enteral o NPT).',
+ [{p:'neo',i:'Prematuro – enteral',v:'VO',t:'dia',u:'mg',min:18,max:24,div:1,f:'Diario',s:'NeoFax'},{p:'neo',i:'Prematuro – NPT',v:'IV',t:'dia',u:'mg',min:15,max:25,div:1,f:'Diario en la NPT',s:'NeoFax'},
+  {p:'neo',i:'Término',v:'VO/IV',t:'fijo',txt:'Ingesta adecuada 40 mg/día VO; en NPT 80 mg/día IV.',s:'NeoFax'},
+  {p:'ped',i:'Escorbuto',v:'VO/IV',t:'fijo',txt:'100–300 mg/día en varias dosis por 1–3 meses.',s:T}],
+ 'VO o IV lenta, diluido en volumen grande; evitar infusión rápida.','Diluir en SN o SG.','Diarrea, náusea, mareo o lipotimia con infusión rápida, cálculos de oxalato con dosis altas, hemólisis en G6PD con dosis altas IV.','Hiperoxaluria; precaución en G6PD con dosis altas.','—');
 F('tiamina','Tiamina (vitamina B1)','Nutrición y vitaminas','vitamina b1 beriberi wernicke',['Ampolleta 100 mg/mL','Tabletas 100 mg'],'Deficiencia de tiamina (beriberi), encefalopatía de Wernicke, prevención en realimentación y errores innatos del metabolismo.',
  [{p:'ped',i:'Beriberi en paciente crítico',v:'IV/IM',t:'fijo',txt:'10–25 mg/dosis IV o IM al día.',s:T},
   {p:'ped',i:'Beriberi – VO',v:'VO',t:'fijo',txt:'10–50 mg/dosis al día por 2 semanas; luego 5–10 mg/día por 1 mes.',s:T}],
@@ -3229,8 +3225,9 @@ F('minociclina','Minociclina','Antibióticos','minocin tetraciclina acne',['Tabl
  [{p:'ped',i:'8–12 años – infecciones generales',v:'VO/IV',t:'d',u:'mg',min:2,max:2,mxd:200,f:'c/12 h (dosis inicial 4 mg/kg, máx. 200 mg)',cond:{age:[8,12.99]},s:HL},
   {p:'ped',i:'Acné (≥12 años)',v:'VO',t:'fijo',txt:'Liberación inmediata 50–100 mg 1–2 veces al día.',cond:{age:[12,18]},s:HL}],
  'VO con abundante agua; puede darse con alimento.','—','Mareo/vértigo, fotosensibilidad, pigmentación de piel y dientes, hipertensión intracraneal, lupus inducido, hepatotoxicidad.','<8 años (tinción dental), embarazo.','PFH y función renal en uso prolongado.');
-F('penicilina-benzatinica','Penicilina G benzatínica (± procaínica)','Antibióticos','benzetacil bicillin faringitis fiebre reumatica sifilis',['Frasco ámpula 1 200 000 UI y 2 400 000 UI (benzatínica)','Combinada benzatínica + procaínica (Bicillin C-R)'],'Faringitis estreptocócica, profilaxis de fiebre reumática, sífilis. Solo IM profunda.',
- [{p:'ped',i:'Faringitis por estreptococo del grupo A (combinada C-R)',v:'IM',t:'fijo',txt:'<14 kg: 600 000 U · 14–<27 kg: 900 000–1 200 000 U · ≥27 kg: 2 400 000 U (C-R) o 1 200 000 U (C-R 900/300), dosis única.',s:HL},
+F('penicilina-benzatinica','Penicilina G benzatínica (± procaínica)','Antibióticos','benzetacil bicillin benzatina faringitis fiebre reumatica sifilis congenita',['Frasco ámpula 600 000, 1 200 000 y 2 400 000 UI (benzatínica)','Combinada benzatínica + procaínica (Bicillin C-R)'],'Faringitis estreptocócica, profilaxis de fiebre reumática, sífilis (incluida la congénita asintomática con madre tratada de forma inadecuada). Solo IM profunda.',
+ [{p:'neo',i:'Sífilis congénita',v:'IM',t:'d',u:'UI',min:50000,max:50000,f:'Dosis única',s:'NeoFax'},
+  {p:'ped',i:'Faringitis por estreptococo del grupo A (combinada C-R)',v:'IM',t:'fijo',txt:'<14 kg: 600 000 U · 14–<27 kg: 900 000–1 200 000 U · ≥27 kg: 2 400 000 U (C-R) o 1 200 000 U (C-R 900/300), dosis única.',s:HL},
   {p:'ped',i:'Benzatínica sola – faringitis / profilaxis de fiebre reumática',v:'IM',t:'fijo',txt:'≤27 kg: 600 000 U · >27 kg: 1 200 000 U, dosis única (profilaxis: c/3–4 semanas).',s:'Referencia habitual (AAP Red Book)'}],
  'IM profunda exclusivamente (glúteo o muslo). NUNCA IV: riesgo de paro cardiaco y muerte.','—','Dolor local, reacciones alérgicas (anafilaxia), reacción de Jarisch-Herxheimer en sífilis, síndrome de Hoigné (procaína).','Alergia a penicilina; vía IV.','Observación 30 min tras la aplicación.',{high:1});
 // ——— Antifúngicos / antiparasitarios / antivirales ———
@@ -3374,10 +3371,6 @@ F('metolazona','Metolazona','Cardiología / diuréticos','zaroxolyn diuretico ti
  [{p:'ped',i:'Edema',v:'VO',t:'dia',u:'mg',min:0.2,max:0.4,div:1,f:'1–2 veces al día',s:HL}],
  'VO.','—','Hipopotasemia, hiponatremia, alcalosis, hiperglucemia, hiperuricemia, deshidratación (potente con furosemida).','Anuria, coma hepático, alergia a sulfonamidas.','Electrolitos diarios al combinar con furosemida, peso, TA.');
 // ——— Hematología / oncología ———
-F('aminocaproico','Ácido aminocaproico','Hematología','amicar antifibrinolitico',['Tabletas 500 mg','Ampolleta 250 mg/mL'],'Sangrado por hiperfibrinólisis, sangrado en cirugía cardiaca, hemofilia (cavidad oral).',
- [{p:'ped',i:'Carga',v:'IV/VO',t:'d',u:'mg',min:100,max:200,f:'Dosis única (IV en 1 h)',s:HL},
-  {p:'ped',i:'Mantenimiento',v:'IV/VO',t:'d',u:'mg',min:50,max:100,f:'c/4–6 h (máx. 24–30 g/día)',s:HL}],
- 'IV en infusión (no en bolo: hipotensión y arritmias) o VO.','Diluir en SN, SG5% o Hartmann.','Náusea, diarrea, hipotensión, mialgias y rabdomiólisis, trombosis, disfunción plaquetaria.','CID, hematuria de vías altas.','Signos de trombosis, CK en uso prolongado, función renal (reducir 75% en oliguria).',{renal:1});
 F('rasburicasa','Rasburicasa','Hematología','elitek fasturtec lisis tumoral acido urico',['Frasco 1.5 mg y 7.5 mg'],'Hiperuricemia en síndrome de lisis tumoral.',
  [{p:'ambos',i:'Hiperuricemia',v:'IV',t:'d',u:'mg',min:0.1,max:0.2,f:'Infusión en 30 min, 1 vez; repetir c/24 h hasta 4 dosis más si se requiere (redondear hacia abajo a múltiplos de 1.5 mg)',s:HL}],
  'IV en 30 min por vía separada.','Diluir en SN (no glucosa) a volumen final de 50 mL.','Hipersensibilidad/anafilaxia, hemólisis y metahemoglobinemia (G6PD), fiebre, vómito, rash.','Deficiencia de G6PD, antecedente de hemólisis o metahemoglobinemia.','Ácido úrico (muestra en hielo, procesar en 4 h), BH, G6PD previa.',{high:1});
@@ -4108,7 +4101,6 @@ Object.assign(CBM,{
  etomidato:['Etomidato sol. iny. 20 mg/10 mL (2 mg/mL) – 040.000.0243.00'],
  sertralina:['Sertralina cáps./tab. 50 mg – 040.000.4484.00'],
  olanzapina:['Olanzapina tab. 10 mg – 010.000.5486.00','Olanzapina sol. iny. 10 mg – 010.000.4489.00'],
- aminocaproico:['Ácido aminocaproico sol. iny. 5 g/20 mL – 010.000.4237.00'],
  alopurinol:['Alopurinol tab. 300 mg – 010.000.3451.00'],
  'sulfadiazina-plata':['Sulfadiazina de plata crema 1% – 010.000.4126.00'],
  sulfacetamida:['Sulfacetamida sódica solución oftálmica 10% – 010.000.2829.00'],
@@ -5075,7 +5067,7 @@ const PROTO=[
    {tm:'0 min',t:'Reconocer y comenzar RCP',L:['Sin respuesta, sin respiración normal y sin pulso (revisar ≤10 s): pida ayuda y el desfibrilador.','Compresiones de alta calidad: 100–120/min, al menos 1/3 del diámetro del tórax, reexpansión completa y pausas mínimas.','Sin vía aérea avanzada: <b>15:2</b> con 2 reanimadores (<b>30:2</b> con 1). Con vía aérea avanzada: compresiones continuas y 1 ventilación c/2–3 s.','Oxígeno, monitor/desfibrilador y acceso IV/IO.']},
    {tm:'c/2 min',t:'Ritmo desfibrilable (FV / TV sin pulso)',L:[
      dz('1.ª descarga',2,2,'J',{mx:200}), dz('2.ª descarga',4,4,'J',{mx:200}),
-     'Siguientes: ≥4 J/kg, sin pasar de 10 J/kg'+(PW()?' ('+fmt(10*PW())+' J)':'')+' ni de la dosis de adulto de su desfibrilador.',
+     'Siguientes: ≥4 J/kg, sin pasar de 10 J/kg ni de la dosis de adulto (200 J o la de su desfibrilador)'+(PW()?': máx. '+fmt(Math.min(10*PW(),200))+' J':'')+'.',
      'Reanude la RCP de inmediato tras cada descarga, 2 min antes de revisar el ritmo.']},
    {tm:'c/3–5 min',t:'Adrenalina',L:[dz('Adrenalina IV/IO',0.01,0.01,'mg',{mx:1,c:0.1,cu:'0.1 mg/mL (1:10 000)'}),'Ritmo no desfibrilable: lo antes posible. Desfibrilable: después de la 2.ª descarga.'],f:['adrenalina']},
    {tm:'Tras la 3.ª descarga',t:'Antiarrítmico (FV/TV refractaria)',L:[dz('Amiodarona IV/IO en bolo',5,5,'mg',{mx:300,c:50,cu:'50 mg/mL',t:'; puede repetirse hasta 3 dosis (15 mg/kg)'}),dz('o lidocaína IV/IO',1,1,'mg',{mx:100,c:20,cu:'20 mg/mL (2%)'})],f:['amiodarona','lidocaina']},
