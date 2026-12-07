@@ -754,7 +754,7 @@ details.casa textarea{width:100%;font:inherit}
     <h3>Guías y artículos citados en la página</h3>
     <ul>
       <li>Reanimación: PALS 2023 (American Heart Association), NRP 9.ª edición y actualización de RCP de la AHA 2025.</li>
-      <li>Urgencias: Surviving Sepsis Campaign pediátrica 2020 y 2026 (Weiss SL et al.), ISPAD 2022 (cetoacidosis), AAP 2021 (lactante febril de 8 a 60 días, Pantell et al.), AAP 2022 (hiperbilirrubinemia ≥35 semanas, Kemper et al.), TREKK (anafilaxia, estado epiléptico, crisis asmática), JTFPP 2020 (anafilaxia), ABEM, guía AES 2016 (estado epiléptico), NAEPP 2007 y GEMA 5.3 (asma).</li>
+      <li>Urgencias: Surviving Sepsis Campaign pediátrica 2020 y 2026 (Weiss SL et al.), ISPAD 2026 (cetoacidosis y estado hiperosmolar), AAP 2021 (lactante febril de 8 a 60 días, Pantell et al.), AAP 2022 (hiperbilirrubinemia ≥35 semanas, Kemper et al.), TREKK (anafilaxia, estado epiléptico, crisis asmática), JTFPP 2020 (anafilaxia), ABEM, guía AES 2016 (estado epiléptico), NAEPP 2007 y GEMA 5.3 (asma).</li>
       <li>Crecimiento y signos vitales: estándares de crecimiento de la OMS (2006 y 2007; tablas LMS del repositorio oficial de la OMS, incluido el perímetro cefálico para la edad, cotejado con las tablas ampliadas publicadas por la OMS), curvas P3–P97 calculadas con esas tablas, cortes de microcefalia (−2 y −3 Z) según la definición del Zika Brazilian Cohorts Consortium (PLOS Glob Public Health 2025;doi:10.1371/journal.pgph.0005425), Bonafide 2013 (frecuencias cardiaca y respiratoria), AAP 2017 (presión arterial) y Dionne 2012 (presión arterial neonatal).</li>
       <li>Vacunación: Programa de Vacunación Universal, Lineamientos Generales 2026 (CeNSIA, Secretaría de Salud; publicados el 13 de enero de 2026): cuadros 5, 6, 7 y 8 y reglas para esquemas atrasados (págs. 33–39), resumidos. Transcritos de las imágenes del documento y verificados con reconocimiento de texto (script en tools/).</li>
       <li>Valores normales de laboratorio por edad: Harriet Lane 2027, tablas 14.1, 14.7, 14.11, 29.1, 29.2 y 29.3 (solo los datos, con encabezados en español; extraídos con un script que se puede repetir). Los rangos varían según el laboratorio.</li>
@@ -776,9 +776,10 @@ details.casa textarea{width:100%;font:inherit}
       <li><b>Infusiones:</b> regla del 6 y del 0.6, ajustadas a la concentración máxima de Taketomo (pediatría) o NeoFax (neonatos).</li>
     </ul>
     <h3>Revisión</h3>
-    <p>Última revisión del contenido: 2 de diciembre de 2026. Versión de la página: 2026.12.02.</p>
+    <p>Última revisión del contenido: 7 de diciembre de 2026. Versión de la página: 2026.12.07.</p>
     <h3>Cambios</h3>
     <ul class="cambios">
+      <li><b>2026.12.07</b> · Cetoacidosis diabética actualizada a ISPAD 2026: con glucosa y sodio distingue la CAD hiperosmolar y el estado hiperglucémico hiperosmolar (osmolalidad efectiva), déficit según el cuadro, reposición en 24–48 h, insulina 0.05 U/kg/h en CAD leve a moderada o menores de 5 años, potasio según la tabla de la guía, dextrosa con glucosa <300 mg/dL, criterios de resolución y transición, opción de insulina subcutánea en CAD leve y lesión cerebral. Calculadora, protocolo de Emergencias y escala.</li>
       <li><b>2026.12.02</b> · Se unieron fichas que estaban repetidas: penicilina G benzatínica (ahora con el esquema del Harriet Lane y el de sífilis congénita de NeoFax), vitamina A (sarampión y prematuros), vitamina C y ácido aminocaproico. En paro, las descargas siguientes indican el tope de 200 J.</li>
       <li><b>2026.11.30b</b> · «Aprende»: 17 perlas, casos y tarjetas nuevas (asma, bronquiolitis, sepsis, anemia, influenza, seguridad y guardia) y filtro por tema. Los textos de «Aprende» y de la hoja para padres ya no llevan la etiqueta de borrador.</li>
       <li><b>2026.11.30</b> · «Aprende»: los ejemplos ya no llevan la etiqueta de borrador.</li>
@@ -859,7 +860,7 @@ details.casa textarea{width:100%;font:inherit}
     </div>
     <div class="fbrow" id="fbrow"><span>¿Encontraste un error o tienes una sugerencia?</span><a class="fbbtn" id="fbfoot" href="#" target="_blank" rel="noopener">Escríbeme</a></div>
     <nav class="lglinks" aria-label="Información legal"><a href="#referencias">Referencias y metodología</a><a href="#privacidad">Aviso de privacidad</a><a href="#terminos">Términos de uso</a></nav>
-    <p class="fupd">Última actualización del contenido: 2 de diciembre de 2026. · <span id="pver" data-v="2026.12.02">Versión 2026.12.02</span></p>
+    <p class="fupd">Última actualización del contenido: 7 de diciembre de 2026. · <span id="pver" data-v="2026.12.07">Versión 2026.12.07</span></p>
   </footer>
 </div>
 
@@ -4904,6 +4905,16 @@ function cPDF(L,brand){ const D=[], warn=[]; let n=0;
   if(warn.length) D.push({k:'ev',t:'Avisos',l:warn}); return D; }
 function liveOut(b,ins,fn){ const o=el('div','cout'); b.appendChild(o); const up=()=>cRender(o,fn()); ins.forEach(i=>i.addEventListener('input',up)); ins.forEach(i=>i.addEventListener('change',up)); up(); }
 const nv=i=>{ const v=parseFloat(String(i.value).replace(',','.')); return isFinite(v)?v:null; };
+// CAD / EHH según ISPAD 2026 (fig. 2 y 3): gravedad por pH venoso o HCO₃; osmolalidad efectiva = 2 × Na + glucosa/18
+const cadClass=(p,hc,gl,na)=>{ const osm=(gl!=null&&na!=null)? 2*na+gl/18 : null, hi=gl!=null&&gl>600&&osm!=null&&osm>320;
+  const ac=(p!=null&&p<7.3)||(hc!=null&&hc<18);
+  const sev=(p!=null&&p<7.1)||(hc!=null&&hc<5)?'Grave':(p!=null&&p<7.2)||(hc!=null&&hc<10)?'Moderada':ac?'Leve':null;
+  const ehh=hi&&!ac&&(hc==null||hc>15);
+  const tipo=p==null&&hc==null? null : ehh?'EHH':hi&&ac?'CAD hiperosmolar':ac?'CAD':'No cumple';
+  return {osm,hi,ac,sev,tipo,
+    leve: tipo==='CAD'&&sev==='Leve'&&(p==null||p>=7.2)&&(hc==null||hc>=10),
+    falta: gl!=null&&gl>600&&na==null };
+};
 function actFrac(P){ if(P.days!=null&&P.days<=28) return 0.8; if(P.years!=null&&P.years<1) return 0.7; return 0.6; }
 
 /* ---------- lista desplegable de calculadoras y escalas ---------- */
@@ -5095,14 +5106,14 @@ const PROTO=[
    {tm:'≥40 min',t:'Estado epiléptico refractario',L:['Si persiste tras la segunda línea: otro fármaco de segunda línea o infusión anestésica (por ejemplo, midazolam) en terapia intensiva, con vía aérea avanzada y monitoreo con EEG.']}
   ];}},
  {id:'cad',t:'Cetoacidosis diabética',ic:'flask',c:'yellow',k:'cetoacidosis diabetica cad diabetes insulina hiperglucemia',
-  src:'ISPAD 2022 (Glaser N et al., Pediatr Diabetes 2022;23:835-56). El Harriet Lane 2027 define la acidosis con HCO₃ <15.',
+  src:'ISPAD 2026 (Glaser N et al., Horm Res Paediatr 2026, doi:10.1159/hrp/adaag078). El Harriet Lane 2027 define la acidosis con HCO₃ <15.',
   steps:()=>[
-   {tm:'0 min',t:'Diagnóstico y gravedad',L:['Glucosa >200 mg/dL (o diabetes conocida) + pH venoso <7.3 o HCO₃ <18 + cetonemia o cetonuria.','<b>Leve:</b> pH <7.3 o HCO₃ <18 · <b>Moderada:</b> pH <7.2 o HCO₃ <10 · <b>Grave:</b> pH <7.1 o HCO₃ <5.']},
-   {tm:'0–1 h',t:'Líquidos',L:[dz('Bolo de SN 0.9%',10,20,'mL',{t:' en 20–30 min; repetir si persiste el choque'}),'Después, reponga el déficit en 24–48 h (calculadora de CAD).'],go:[['Abrir la calculadora de CAD',()=>openAcc('calc',/^Cetoacidosis diabética/)]]},
-   {tm:'Antes de la insulina',t:'Potasio',L:['⚠ K <3.5 mEq/L: no inicie la insulina; reponga primero el potasio.',dz('Reposición de K sin pasar de',0.5,0.5,'mEq',{per:'/h'})],f:['cloruro-potasio']},
-   {tm:'≥1 h después de iniciar líquidos',t:'Insulina en infusión',L:[dz('Insulina regular IV',0.05,0.1,'UI',{per:'/h',c:1,cu:'1 UI/mL (50 UI en 50 mL)'}),'Sin bolo de insulina.'],f:['insulina']},
-   {tm:'Cada hora',t:'Controles',L:['Glucosa capilar, estado neurológico, signos vitales y balance cada hora; electrolitos y gasometría venosa cada 2–4 h.']},
-   {tm:'Si hay deterioro neurológico',t:'Edema cerebral',L:['Cefalea, vómito, bradicardia, hipertensión, deterioro del estado de alerta: trate de inmediato.',dz('Manitol 20%',0.5,1,'g',{c:0.2,cu:'0.2 g/mL',t:' en 10–15 min'}),dz('o NaCl 3%',2.5,5,'mL',{t:' en 10–15 min'})],f:['manitol']}
+   {tm:'0 min',t:'Diagnóstico y gravedad',L:['Glucosa >200 mg/dL + pH venoso <7.3 o HCO₃ <18 + cetonemia (β-hidroxibutirato ≥3 mmol/L) o cetonuria.','<b>Leve:</b> pH <7.3 o HCO₃ <18 · <b>Moderada:</b> pH <7.2 o HCO₃ <10 · <b>Grave:</b> pH <7.1 o HCO₃ <5.','Glucosa >600 mg/dL con osmolalidad efectiva >320: <b>CAD hiperosmolar</b> si hay acidosis; <b>estado hiperglucémico hiperosmolar</b> si pH ≥7.3 y HCO₃ >15 (más líquidos y menos insulina: calculadora).','Monitor cardiaco y 2 accesos venosos (uno para muestras).']},
+   {tm:'0–1 h',t:'Líquidos',L:[dz('Bolo de SN 0.9%',10,20,'mL',{t:' en 20–30 min (20 mL/kg si la perfusión es mala); repetir si sigue mala'}),'Después, reponga el déficit (leve 5%, moderada 7%, grave 10%) más mantenimiento en 24–48 h con solución de 0.45% a 0.9% (calculadora de CAD).'],go:[['Abrir la calculadora de CAD',()=>openAcc('calc',/^Cetoacidosis diabética/)]]},
+   {tm:'Antes de la insulina',t:'Potasio',L:['⚠ K <3.5 mEq/L al ingreso: no inicie la insulina; inicie el potasio (40 mEq/L) desde la expansión y mida K cada hora.','K 3.5–5.4: 40 mEq/L (KCl 20 + fosfato de potasio 20) junto con la insulina. K ≥5.5: sin potasio hasta que baje y orine.','⚠ K <3.0 durante el tratamiento: suspenda la insulina hasta K ≥3.0.',dz('Reposición de K sin pasar de',0.5,0.5,'mEq',{per:'/h',mx:40})],f:['cloruro-potasio']},
+   {tm:'1–2 h después de iniciar líquidos',t:'Insulina en infusión',L:[dz('Insulina regular IV',0.05,0.1,'UI',{per:'/h',c:1,cu:'1 UI/mL (50 UI en 50 mL)'}),'0.1 UI/kg/h es lo estándar; 0.05 en CAD leve a moderada o <5 años. Sin bolo de insulina.','Glucosa <300 mg/dL (o baja >90 mg/dL/h): agregue dextrosa sin bajar la insulina.'],f:['insulina']},
+   {tm:'Cada hora',t:'Controles',L:['Glucosa capilar, estado neurológico, signos vitales y balance cada hora (cada 30 min en <2 años o acidosis grave); electrolitos, Ca, Mg, P y gasometría venosa cada 2–4 h.','Resolución: pH >7.30, HCO₃ >18, β-hidroxibutirato <1 mmol/L o brecha aniónica normal; no use la cetonuria.']},
+   {tm:'Si hay deterioro neurológico',t:'Lesión cerebral',L:['Cefalea nueva o que empeora, vómito que reaparece, bradicardia, hipertensión, irritabilidad o somnolencia, incontinencia o signos focales: descarte hipoglucemia y trate de inmediato, sin esperar imagen.',dz('Manitol 20%',0.5,1,'g',{c:0.2,cu:'0.2 g/mL',t:' en 10–15 min'}),dz('o NaCl 3%',2.5,5,'mL',{t:' en 10–15 min'}),'Repetir si no responde en ~30 min.'],f:['manitol']}
   ]},
  {id:'sepsis',t:'Choque séptico',ic:'germ',c:'green',k:'choque septico sepsis shock antibiotico vasoactivo',
   src:'Surviving Sepsis Campaign pediátrica 2020 (Weiss SL et al., Pediatr Crit Care Med 2020;21:e52-e106) y 2026 (Weiss SL et al., Intensive Care Med 2026;52:937-83). Hidrocortisona y vasoactivos coinciden con Taketomo.',
@@ -5707,11 +5718,19 @@ function escMore(g,P){
 
   /* ---- metabólico ---- */
   accSec(g,'Metabólico');
-  { const b=ccard(g,'vig','Cetoacidosis diabética · gravedad (ISPAD)','Por pH venoso o bicarbonato. El manejo completo con peso está en Calculadoras.');
-    const ph=numIn(null,'0.01','pH'), hc=numIn(null,'any','HCO₃'); const m=el('div','mini'); m.append(fld('pH',ph),fld('HCO₃ (mEq/L)',hc)); b.appendChild(m);
-    liveOut(b,[ph,hc],()=>{ const p=nv(ph), h=nv(hc); if(p==null&&h==null) return ['Capture pH o HCO₃.'];
-      return [(p!=null&&p<7.1)||(h!=null&&h<5)?'⚠ Grave (pH <7.1 o HCO₃ <5).':(p!=null&&p<7.2)||(h!=null&&h<10)?'⚠ Moderada (pH <7.2 o HCO₃ <10).':(p!=null&&p<7.3)||(h!=null&&h<18)?'Leve (pH <7.3 o HCO₃ <18).':'No cumple criterio de acidosis de CAD (pH ≥7.3 y HCO₃ ≥18).']; });
-    srcLine(b,'ISPAD 2022 y Harriet Lane 2027, cap. 10.'); }
+  { const b=ccard(g,'vig','Cetoacidosis diabética · gravedad y estado hiperosmolar (ISPAD)','Por pH venoso o bicarbonato; con glucosa y sodio distingue la CAD hiperosmolar y el estado hiperglucémico hiperosmolar. El manejo completo con peso está en Calculadoras.');
+    const ph=numIn(null,'0.01','pH'), hc=numIn(null,'any','HCO₃'), gl=numIn(null,'any','glucosa'), na=numIn(null,'any','Na'); const m=el('div','mini'); m.append(fld('pH',ph),fld('HCO₃ (mEq/L)',hc),fld('Glucosa (mg/dL)',gl),fld('Na (mEq/L)',na)); b.appendChild(m);
+    liveOut(b,[ph,hc,gl,na],()=>{ const p=nv(ph), h=nv(hc), X=cadClass(p,h,nv(gl),nv(na)); if(!X.tipo) return ['Capture pH o HCO₃.'];
+      const L=[];
+      if(X.tipo==='EHH') L.push('⚠ Estado hiperglucémico hiperosmolar (glucosa >600 mg/dL, osmolalidad efectiva >320, pH ≥7.3 y HCO₃ >15, cetonas bajas: β-hidroxibutirato <1.5 mmol/L o cetonuria <2+). Requiere más líquidos y menos insulina que la CAD.');
+      else if(X.tipo==='No cumple') L.push('No cumple criterio de acidosis de CAD (pH ≥7.3 y HCO₃ ≥18).');
+      else { L.push((X.sev==='Leve'?'':'⚠ ')+X.sev+(X.sev==='Grave'?' (pH <7.1 o HCO₃ <5).':X.sev==='Moderada'?' (pH <7.2 o HCO₃ <10).':' (pH <7.3 o HCO₃ <18).'));
+        if(X.tipo==='CAD hiperosmolar') L.push('⚠ CAD hiperosmolar (glucosa >600 mg/dL y osmolalidad efectiva >320): más líquidos que la CAD habitual y vigilancia estrecha de electrolitos y estado neurológico.');
+        if(X.leve) L.push({n:'pH ≥7.2 y HCO₃ ≥10: si está alerta, sin vómito, con buena perfusión y no hiperosmolar, puede ser candidato al manejo con insulina subcutánea (solo en centros con experiencia).'}); }
+      if(X.osm!=null) L.push('Osmolalidad efectiva (2 × Na + glucosa/18): '+fmt(Math.round(X.osm))+' mOsm/kg.');
+      if(X.falta) L.push({n:'Glucosa >600 mg/dL: capture el sodio para calcular la osmolalidad efectiva.'});
+      return L; });
+    srcLine(b,'ISPAD 2026 (Glaser N et al., Horm Res Paediatr 2026, doi:10.1159/hrp/adaag078), fig. 2 y 3; Harriet Lane 2027, cap. 10.',1); }
 }
 
 /* ---------- escalas neonatales: Silverman-Andersen, Capurro y Ballard ---------- */
@@ -6063,7 +6082,7 @@ function renderCalc(){
       L.push({s:'Recontrolar gasometría y electrolitos al terminar; calcular de nuevo con el EB nuevo.'});
       L.push('Carga de sodio: '+fmt(r1(dose))+' mEq de Na ('+fmt(r1(dose/w))+' mEq/kg); cada mEq de bicarbonato aporta 1 mEq de Na.');
       L.push('⚠ Contraindicado con ventilación inadecuada, alcalosis respiratoria o hipocloremia. No mezclar con calcio, norepinefrina ni dobutamina. Puede causar hipernatremia, hipopotasemia, hipocalcemia e hipomagnesemia: corregir el K antes. Necrosis si se extravasa.');
-      L.push({n:'No indicado de rutina en CAD (ISPAD 2022) ni en paro (PALS), salvo hiperpotasemia, intoxicaciones (p. ej., tricíclicos) o acidosis grave documentada.'});
+      L.push({n:'No indicado de rutina en CAD (ISPAD 2026: solo pH <6.9 con inestabilidad que no responde a vasoactivos, lesión renal grave o hiperpotasemia grave) ni en paro (PALS), salvo hiperpotasemia, intoxicaciones (p. ej., tricíclicos) o acidosis grave documentada.'});
       return L; });
     srcLine(b,'Harriet Lane 2027, formulario (bicarbonato de sodio): fórmulas, dilución a 0.5 mEq/mL, máx. 1 mEq/kg/h, contraindicaciones e incompatibilidades. Presentación 7.5%: Cuadro Básico IMSS.');
     srcLine(b,'Reponer la mitad del déficit y recontrolar: uso habitual.',1); }
@@ -6137,49 +6156,62 @@ function renderCalc(){
 
   // CAD
   accSec(g,'Por peso: urgencias');
-  { const b=ccard(g,'vig','Cetoacidosis diabética (Harriet Lane 2027 / ISPAD 2022)','Diagnóstico (ISPAD 2022): glucosa >200 mg/dL (o DM conocida) + pH <7.3 o HCO₃ <18 + cetonemia/cetonuria. El Harriet Lane 2027 usa HCO₃ <15.');
+  { const b=ccard(g,'vig','Cetoacidosis diabética y estado hiperosmolar (ISPAD 2026 / Harriet Lane 2027)','Diagnóstico (ISPAD 2026): glucosa >200 mg/dL + pH venoso <7.3 o HCO₃ <18 + cetonemia (β-hidroxibutirato ≥3 mmol/L) o cetonuria. Con glucosa y sodio distingue la CAD hiperosmolar y el estado hiperglucémico hiperosmolar (EHH). El Harriet Lane 2027 usa HCO₃ <15.');
     b.style.gridColumn='span 2';
-    const ph=numIn(7.15), hco=numIn(8), deh=selIn([['5','Deshidratación 5%'],['7','7%'],['10','10%']],'7'), bolo=numIn(10), ins=selIn([['0.1','0.1 U/kg/h'],['0.05','0.05 U/kg/h (<2 años o leve)']],(P.years!=null&&P.years<2)?'0.05':'0.1');
+    const ph=numIn(7.15), hco=numIn(8), glu=numIn(null,'any','glucosa'), nas=numIn(null,'any','Na'), deh=selIn([['auto','Según el cuadro (ISPAD)'],['5','5%'],['7','7%'],['10','10%'],['12','12%'],['15','15%']],'auto'), hrs=selIn([['48','48 h'],['36','36 h'],['24','24 h']],'48'), bolo=numIn(10), ins=selIn([['0.1','0.1 U/kg/h'],['0.05','0.05 U/kg/h (leve-moderada o <5 años)'],['0.025','0.025 U/kg/h (EHH)']],(P.years!=null&&P.years<5)?'0.05':'0.1');
     const sol=selIn([['ss','Solución salina 0.9%'],['h','Hartmann']],'ss');
-    const m=el('div','mini'); m.append(fld('pH',ph),fld('HCO₃',hco),fld('Déficit',deh),fld('Bolo (mL/kg)',bolo),fld('Insulina',ins),fld('Solución de las bolsas',sol)); b.appendChild(m);
+    const m=el('div','mini'); m.append(fld('pH',ph),fld('HCO₃',hco),fld('Glucosa (mg/dL)',glu),fld('Na (mEq/L)',nas),fld('Déficit',deh),fld('Reponer en',hrs),fld('Bolo (mL/kg)',bolo),fld('Insulina',ins),fld('Solución de las bolsas',sol)); b.appendChild(m);
     // solución base de las 2 bolsas (mEq/L; Hartmann según el Cuadro Básico IMSS: NaCl 6 g, KCl 0.3 g, CaCl2 0.2 g y lactato de sodio 3.1 g por litro)
     const SOLS={ss:{n:'Solución salina 0.9%',na:154,k:0},h:{n:'Hartmann',na:130.4,k:4.02}};
-    const cadCalc=()=>{ const p=nv(ph), hc=nv(hco); let gr='—';
-      if(p!=null||hc!=null){ gr= (p!=null&&p<7.1)||(hc!=null&&hc<5)?'Grave':(p!=null&&p<7.2)||(hc!=null&&hc<10)?'Moderada':(p!=null&&p<7.3)||(hc!=null&&hc<18)?'Leve':'No cumple criterio de acidosis (pH ≥7.3 y HCO₃ ≥18)'; }
-      const hs=w<=10?100*w:w<=20?1000+50*(w-10):Math.min(1500+20*(w-20),2400);
-      const defml=(+deh.value)*10*w, bol=(nv(bolo)||10)*w, rate=(defml-bol+hs*2)/48, ir=(+ins.value)*w, S=SOLS[sol.value]||SOLS.ss, V=1020;
+    const cadCalc=()=>{ const p=nv(ph), hc=nv(hco), X=cadClass(p,hc,nv(glu),nv(nas)); let gr='—';
+      if(X.tipo) gr= X.tipo==='No cumple'?'No cumple criterio de acidosis (pH ≥7.3 y HCO₃ ≥18)':X.tipo==='EHH'?'EHH':X.sev+(X.tipo==='CAD hiperosmolar'?' · hiperosmolar':'');
+      // déficit supuesto (ISPAD 2026): leve 5%, moderada 7%, grave 10%; CAD hiperosmolar 100–120 mL/kg; EHH 12–15%
+      const dp= deh.value!=='auto'? +deh.value : X.tipo==='EHH'?12 : X.tipo==='CAD hiperosmolar'?10 : X.sev==='Grave'?10 : X.sev==='Leve'?5 : 7;
+      const H=+hrs.value||48, hs=w<=10?100*w:w<=20?1000+50*(w-10):Math.min(1500+20*(w-20),2400);
+      const defml=dp*10*w, bol=(nv(bolo)||10)*w, rate=(defml-bol+hs*H/24)/H, ir=(+ins.value)*w, S=SOLS[sol.value]||SOLS.ss, V=1020;
       const naA=Math.round(S.na*1000/V), kA=Math.round((S.k+40)*1000/V), naB=Math.round(S.na*800/V), kB=Math.round((S.k*0.8+40)*1000/V);
       const dist=[['≥300',1,0],['250–299',0.75,0.25],['200–249',0.5,0.5],['150–199',0.25,0.75],['100–149',0,1],['<100',0,1]]
         .map(([gl,a,bb])=>[gl,fmt(rate*a)+' ('+Math.round(a*100)+'%)',fmt(rate*bb)+' ('+Math.round(bb*100)+'%)',fmt(Math.round(9.8*bb*10)/10)+'%']);
-      return {gr,hs,defml,bol,rate,ir,S,h:sol.value==='h',naA,kA,naB,kB,dist}; };
+      return {gr,X,dp,H,hs,defml,bol,rate,ir,S,h:sol.value==='h',naA,kA,naB,kB,dist}; };
     const bagA=C=>'Bolsa A (sin glucosa): '+C.S.n+' 1000 mL + KCl 20 mEq + fosfato de potasio 20 mEq. Volumen final 1020 mL.';
     const bagB=C=>'Bolsa B (glucosa al 9.8%): solución glucosada 50% 200 mL + '+C.S.n.replace(/^S/,'s')+' 800 mL + KCl 20 mEq + fosfato de potasio 20 mEq. Volumen final 1020 mL.';
     const HART_CA='⚠ El Hartmann contiene calcio (2.7 mEq/L): confirme con farmacia la compatibilidad con el fosfato de potasio antes de mezclarlos.';
-    const cadFn=()=>{ const C=cadCalc(), {gr,hs,defml,bol,rate,ir}=C;
-      return [{k:[['Gravedad (ISPAD)',/^No cumple/.test(gr)?'No cumple':gr],['Bolo de solución salina 0.9% en 1 h',fmt(bol)+' mL'],['Líquidos (48 h)',fmt(rate)+' mL/h'],['Insulina (1 U/mL)',fmt(ir)+' U/h = '+fmt(ir)+' mL/h']]},
+    const cadFn=(pdf)=>{ const C=cadCalc(), {gr,X,dp,H,hs,defml,bol,rate,ir}=C, E=X.tipo==='EHH', HO=X.tipo==='CAD hiperosmolar', bk=nv(bolo)||10;
+      const hb=x=>fmt(Math.round(x*w*10)/10);
+      return [{k:[['Cuadro (ISPAD 2026)',/^No cumple/.test(gr)?'No cumple':gr],['Bolo de solución salina 0.9%',fmt(bol)+' mL'],['Líquidos ('+H+' h)',fmt(rate)+' mL/h'],E?['Insulina','Diferida (ver el paso de insulina)']:['Insulina (1 U/mL)',fmt(ir)+' U/h = '+fmt(ir)+' mL/h']]},
         /^No cumple/.test(gr)? {n:gr+'.'} : null,
-        {s:'Bolo: '+fmt(bol)+' mL de solución salina 0.9% en 1 h (10–20 mL/kg; repetir si hay choque).'},
-        {s:'Total de líquidos = mantenimiento + déficit '+deh.value+'% ('+fmt(defml)+' mL) en 48 h, restando el bolo: '+fmt(rate)+' mL/h (habitualmente ≈1.5× mantenimiento = '+fmt(hs*1.5/24)+' mL/h). Este total se reparte entre las 2 bolsas (pasos 6 y 7).'},
-        {s:'Insulina rápida IV '+fmt(ir)+' U/h ('+ins.value+' U/kg/h; considerar 0.05 en <2 años), sin bolo, empezando ≥1 h después de iniciar los líquidos (ISPAD). Mezcla: 50 U en 50 mL de solución salina 0.9% (1 U/mL) → '+fmt(ir)+' mL/h.'},
-        {s:'Potasio: cuando orine y K <5.5, KCl 20 mEq + fosfato de potasio 20 mEq en cada bolsa (≈'+C.kA+' mEq/L de K en la bolsa A); vigilar K c/1 h; máx. 0.5 mEq/kg/h. Si K <3.5: posponer la insulina y reponer el K primero, con monitor (ISPAD). El HL sube a 30 + 30 mEq/L si K <3.'},
-        {s:'Glucosa: al bajar a 250–300 mg/dL, o antes si baja >90 mg/dL/h, agregar dextrosa sin bajar la insulina mientras persista la acidosis; puede requerir SG10% o hasta SG12.5% (ISPAD).'},
+        X.osm!=null&&!pdf? 'Osmolalidad efectiva (2 × Na + glucosa/18): '+fmt(Math.round(X.osm))+' mOsm/kg.' : X.falta? {n:'Glucosa >600 mg/dL: capture el sodio para saber si es CAD hiperosmolar o EHH.'} : null,
+        E? '⚠ Estado hiperglucémico hiperosmolar: más líquidos y menos insulina que la CAD'+(pdf?'.':', y repone la diuresis. Manejo en terapia intensiva.') : null,
+        HO&&pdf? null : HO? '⚠ CAD hiperosmolar: bolo de 20–30 mL/kg (suele requerir ≥40 mL/kg en total), déficit de 100–120 mL/kg e insulina de preferencia a 0.05 U/kg/h si la acidosis es leve a moderada; vigile de cerca electrolitos y estado neurológico.' : null,
+        X.leve&&!pdf? {n:'CAD leve (pH ≥7.2 y HCO₃ ≥10): si está alerta, sin vómito, con buena perfusión y no hiperosmolar, puede manejarse con insulina subcutánea en centros con experiencia: insulina rápida (lispro o aspart) '+hb(0.1)+'–'+hb(0.15)+' U (0.1–0.15 U/kg) c/2 h, o '+hb(0.15)+'–'+hb(0.2)+' U (0.15–0.2 U/kg) c/3–4 h si ya recibió basal; basal en debut '+hb(0.3)+'–'+hb(0.5)+' U (0.3–0.5 U/kg) o su dosis habitual; líquidos 50 mL/kg en 24 h ('+fmt(50*w)+' mL) VO o IV con 20 mEq/L de K. Pasar al esquema IV si vomita, se altera el estado de alerta, hay inestabilidad o no mejora la acidosis.'} : null,
+        pdf? {s:'Bolo: '+fmt(bol)+' mL de solución salina 0.9% en 20–30 min; repetir si la perfusión sigue mala.'+(HO?' CAD hiperosmolar: bolo de 20–30 mL/kg y déficit de 100–120 mL/kg; vigilancia estrecha.':'')} : {s:'Bolo: '+fmt(bol)+' mL de solución salina 0.9% en 20–30 min ('+(E?'≥20 mL/kg; suele requerir ≥40 mL/kg':HO?'20–30 mL/kg':'10–20 mL/kg; 20 mL/kg si la perfusión es mala')+'); repetir si la perfusión sigue mala. En choque, bolos de 10–20 mL/kg en la 1.ª hora como choque séptico, con antibiótico empírico. Puede usar Hartmann en el bolo, salvo K >5.5 o falla renal.'+((E||HO)&&bk<20?' ⚠ Con '+fmt(bk)+' mL/kg el bolo queda por debajo de lo recomendado para este cuadro.':'')},
+        pdf? {s:'Total de líquidos = mantenimiento + déficit '+dp+'% ('+fmt(defml)+' mL) en '+H+' h, restando el bolo: '+fmt(rate)+' mL/h, repartido entre las 2 bolsas.'+(E?' Reponer la diuresis: 0.5 mL por cada mL de orina.':'')} : {s:'Total de líquidos = mantenimiento + déficit '+dp+'% ('+fmt(defml)+' mL'+(deh.value==='auto'?', supuesto por ISPAD: leve 5%, moderada 7%, grave 10%'+(HO?', hiperosmolar 10–12%':'')+(E?', EHH 12–15%':''):'')+') en '+H+' h, restando el bolo: '+fmt(rate)+' mL/h. Solución de 0.45% a 0.9%; no restrinja líquidos si la perfusión lo pide. Este total se reparte entre las 2 bolsas.'+(E?' En EHH además reponga la diuresis: 0.5 mL de solución por cada mL de orina.':'')},
+        E&&pdf? {s:'Insulina: iniciarla solo cuando la glucosa baje <50 mg/dL/h con líquidos; '+fmt(Math.round(0.025*w*100)/100)+'–'+fmt(Math.round(0.05*w*100)/100)+' U/h (0.025–0.05 U/kg/h), sin bolo (1 U/mL).'} : E? {s:'Insulina: no la inicie mientras la glucosa baje ≥50 mg/dL/h solo con líquidos. Cuando baje menos, insulina IV '+fmt(Math.round(0.025*w*100)/100)+'–'+fmt(Math.round(0.05*w*100)/100)+' U/h (0.025–0.05 U/kg/h), sin bolo, para que baje 50–75 mg/dL/h. Si hay más cetosis y acidosis, iníciela antes. Mezcla: 50 U en 50 mL de solución salina 0.9% (1 U/mL).'}
+          : pdf? {s:'Insulina regular IV '+fmt(ir)+' U/h ('+ins.value+' U/kg/h), sin bolo, 1–2 h después de iniciar los líquidos y solo con K ≥3.5. Mezcla: 50 U en 50 mL de solución salina 0.9% (1 U/mL) → '+fmt(ir)+' mL/h.'} : {s:'Insulina regular IV '+fmt(ir)+' U/h ('+ins.value+' U/kg/h), sin bolo, 1–2 h después de iniciar los líquidos y solo con K ≥3.5. 0.1 U/kg/h es lo estándar; 0.05 en CAD leve a moderada o <5 años (si la acidosis no mejora, súbala). Mezcla: 50 U en 50 mL de solución salina 0.9% (1 U/mL) → '+fmt(ir)+' mL/h. Si no hay insulina regular, puede usarse un análogo IV.'},
+        pdf? {s:'Potasio (ISPAD 2026): K 3.5–5.4 con diuresis: KCl 20 + fosfato de potasio 20 mEq en cada bolsa. K ≥5.5: sin K hasta que baje y orine. K <3.5 al ingreso: no iniciar la insulina, reponer K primero. K <3.0 durante el tratamiento: suspender la insulina. Máx. 0.5 mEq/kg/h ('+fmt(Math.min(0.5*w,40))+' mEq/h).'} : {s:'Potasio (ISPAD 2026, tabla 2): con K 3.5–5.4 y diuresis, KCl 20 mEq + fosfato de potasio 20 mEq en cada bolsa (≈'+C.kA+' mEq/L de K en la bolsa A) desde que inicia la insulina; K c/2–3 h. K ≥5.5: sin K hasta que baje y orine; K c/1 h. K <3.5 al ingreso: no inicie la insulina; inicie el K desde la expansión, 40 mEq/L, K c/1 h. K 3.0–3.4 durante el tratamiento: reduzca la insulina si el K no sube en 1 h. K <3.0: suspenda la insulina hasta K ≥3.0; 60 mEq/L solo por vía central; K c/30–60 min. Máx. 0.5 mEq/kg/h ('+fmt(Math.min(0.5*w,40))+' mEq/h; nunca más de 40 mEq/h). El HL sube a 30 + 30 mEq/L si K <3.'},
+        pdf? {s:'Fósforo c/'+(E?'2–3':'2–4')+' h; tratar si P <1.5 mg/dL.'} : {s:'Fósforo: mídalo en CAD moderada o grave (y en EHH c/2–3 h); con P <1.5 mg/dL trátelo aunque no tenga síntomas. Vigile calcio y magnesio mientras repone fosfato.'+(E?' Magnesio solo si Mg <1.2 mg/dL con arritmia, hipopotasemia refractaria o hipocalcemia: '+fmt(25*w)+'–'+fmt(Math.min(50*w,2000))+' mg (25–50 mg/kg) c/4–6 h por 3–4 dosis, a ≤150 mg/min y ≤2 g/h.':'')},
+        E&&pdf? {s:'Na sérico c/2 h (que baje <0.5 mEq/L/h); glucosa al 2.5–5% si baja >90 mg/dL/h.'} : E? {s:'Glucosa: después de las primeras horas, si baja >90 mg/dL/h agregue glucosa al 2.5–5% a la solución. Sodio sérico c/2 h: que baje <0.5 mEq/L/h; osmolalidad 3–8 mOsm/kg/h. Si el Na corregido no baja, ajuste el sodio de la solución, no el goteo.'}
+          : pdf? {s:'Glucosa <300 mg/dL (o baja >90 mg/dL/h): agregar dextrosa con la bolsa B sin bajar la insulina mientras persista la acidosis.'} : {s:'Glucosa: al bajar a <300 mg/dL, o antes si baja >90 mg/dL/h, agregar dextrosa sin bajar la insulina mientras persista la acidosis; puede requerir SG10% a SG12.5% (ISPAD 2026; el sistema de 2 bolsas es el método que propone la guía). Reduzca la insulina solo si persiste la hipoglucemia con glucosa suficiente, o con hipopotasemia o hipofosfatemia graves.'},
         {s:'Sistema de 2 bolsas: preparar cada una así:'},
         {t:{h:['','Bolsa A','Bolsa B'],
           r:[[C.S.n,'1000 mL','800 mL'],['Solución glucosada 50%','—','200 mL'],['KCl','20 mEq','20 mEq'],['Fosfato de potasio','20 mEq','20 mEq'],['Volumen final','1020 mL','1020 mL'],['Glucosa','0%','9.8%'],['Na · K (mEq/L)',C.naA+' · '+C.kA,C.naB+' · '+C.kB]].map(r=>r.map((c,j)=>j?c.replace(/ /g,'\u00a0'):c))}},
-        {n:'La bolsa B lleva menos sodio que la A: al subir su proporción baja el sodio que recibe el paciente. Vigile el Na sérico c/2 h.'},
+        pdf? null : {n:'La bolsa B lleva menos sodio que la A: al subir su proporción baja el sodio que recibe el paciente. Vigile el Na sérico c/2 h.'},
         C.h? HART_CA : null,
         {s:'El total se mantiene en '+fmt(rate)+' mL/h; repartirlo entre las bolsas según la glucemia de cada hora (mL/h y porcentaje del total):'},
         {t:{h:['Glucemia (mg/dL)','Bolsa A','Bolsa B','Glucosa'],r:C.dist}},
+        E&&!pdf? {n:'En EHH la tabla de reparto (pensada para CAD) solo orienta: la meta es glucosa <270 mg/dL y la glucosa se agrega solo si baja >90 mg/dL/h después de las primeras horas.'} : null,
         '⚠ Glucemia <100 mg/dL: todo por la bolsa B y avisar al médico para ajustar la insulina.',
-        {n:'Glucometría capilar c/1 h; electrolitos séricos, química sanguínea y gasometría venosa c/2–4 h.'},
-        '⚠ Edema cerebral (cefalea, bradicardia, HTA, deterioro neurológico): manitol '+fmt(0.5*w)+'–'+fmt(1*w)+' g (0.5–1 g/kg) en 10–15 min o NaCl 3% '+fmt(2.5*w)+'–'+fmt(5*w)+' mL (2.5–5 mL/kg).']; };
-    liveOut(b,[ph,hco,deh,bolo,ins,sol],cadFn);
+        pdf? {n:'Glucometría, signos vitales, estado neurológico y balance c/1 h; electrolitos, Ca, Mg, P y gasometría venosa c/2–4 h.'} : {n:'Glucometría capilar, signos vitales, estado neurológico y balance c/1 h (c/30 min en <2 años, acidosis grave o alteración neurológica); electrolitos, química sanguínea, Ca, Mg, P y gasometría venosa c/2–4 h. El monitor continuo de glucosa complementa, no sustituye, la glucometría.'},
+        pdf? {s:'Resolución: pH >7.30, HCO₃ >18, beta-hidroxibutirato <1 mmol/L o brecha aniónica normal. Insulina basal ≥4 h antes de suspender la IV.'} : {s:'Resolución de la CAD: pH >7.30, HCO₃ >18, β-hidroxibutirato <1 mmol/L o brecha aniónica normal (no use la cetonuria). La acidosis hiperclorémica (Cl/Na >0.79) es benigna y no retrasa el paso a insulina subcutánea. Transición: insulina basal ≥4 h antes de suspender la IV (puede iniciarse antes, con la infusión bajada a 0.05 U/kg/h); si la basal va junto a la suspensión, la rápida con alimento 15–30 min antes; con bomba, reiniciarla 1 h antes.'},
+        pdf? null : {n:'Bicarbonato: no de rutina; solo con pH <6.9 e inestabilidad hemodinámica que no responde a vasoactivos, lesión renal grave con acidosis refractaria o hiperpotasemia que amenaza la vida.'},
+        '⚠ Lesión cerebral (cefalea nueva o que empeora, vómito que reaparece, bradicardia, HTA, irritabilidad o somnolencia, incontinencia, signos focales): descarte hipoglucemia y trate de inmediato, sin esperar imagen: manitol '+fmt(0.5*w)+'–'+fmt(1*w)+' g (0.5–1 g/kg) en 10–15 min o NaCl 3% '+fmt(2.5*w)+'–'+fmt(5*w)+' mL (2.5–5 mL/kg) en 10–15 min; repetir si no responde en ~30 min.']; };
+    liveOut(b,[ph,hco,glu,nas,deh,hrs,bolo,ins,sol],cadFn);
     { const z=n=>String(n).padStart(2,'0'), msg=el('span','svmsg'), bx=el('div','cadpdf'); b.appendChild(el('p','chd','Hojas para imprimir'));
       const hdr=d=>[{k:'blank',l:['Nombre','Cama','Expediente']},{k:'pt',t:'Peso: '+fmt(w)+' kg · Edad: '+(P.days!=null?wAgeTxt(P):'sin capturar')+' · Fecha y hora: '+d.toLocaleDateString('es-MX')+' '+d.toLocaleTimeString('es-MX',{hour:'2-digit',minute:'2-digit'})}];
-      const SRC={k:'src',l:['ISPAD 2022 (Glaser N et al., Pediatr Diabetes 2022;23:835-56); Harriet Lane Handbook 2027, eFig. 10.1. Tabla de reparto de 2 bolsas: Hurley Medical Center, Glob Pediatr Health 2021 (doi:10.1177/2333794X21991532), fuente externa a los libros. Hartmann: composición del Cuadro Básico IMSS. Generado con Pedia Life.']};
+      const SRC={k:'src',l:['ISPAD 2026 (Glaser N et al., Horm Res Paediatr 2026, doi:10.1159/hrp/adaag078); Harriet Lane Handbook 2027, eFig. 10.1. Tabla de reparto de 2 bolsas: Hurley Medical Center, Glob Pediatr Health 2021 (doi:10.1177/2333794X21991532), fuente externa a los libros. Hartmann: composición del Cuadro Básico IMSS. Generado con Pedia Life.']};
       const SHEETS=[]; const go=(lab,file,ttl,mk,sub)=>SHEETS.push({ttl,mk,sub});
-      go('PDF: indicaciones médicas','indicaciones','Cetoacidosis diabética',(d,C)=>{ const D=hdr(d); D[1].t+=' · pH '+(ph.value||'—')+' · HCO3 '+(hco.value||'—')+' mmol/L · Deshidratación '+deh.value+'% · Bolo '+(nv(bolo)||10)+' mL/kg · Insulina '+ins.value+' U/kg/h · Bolsas con '+(C.h?'Hartmann':'solución salina 0.9%');
-        return D.concat(cPDF(cadFn().concat(['⚠ Insulina y potasio son de alto riesgo: doble verificación antes de administrar. Ajuste al protocolo de su hospital.']),true)).concat([{k:'blank',l:['Elaboró','Firma']},SRC]); },'INDICACIONES MÉDICAS');
+      go('PDF: indicaciones médicas','indicaciones','Cetoacidosis diabética',(d,C)=>{ const D=hdr(d); D[1].t+=' · pH '+(ph.value||'—')+' · HCO3 '+(hco.value||'—')+' mmol/L'+(glu.value?' · Glucosa '+glu.value+' mg/dL':'')+(nas.value?' · Na '+nas.value:'')+(C.X.osm!=null?' · Osmolalidad efectiva '+fmt(Math.round(C.X.osm))+' mOsm/kg':'')+' · Deshidratación '+C.dp+'% en '+C.H+' h · Bolo '+(nv(bolo)||10)+' mL/kg · Insulina '+ins.value+' U/kg/h · Bolsas con '+(C.h?'Hartmann':'solución salina 0.9%');
+        return D.concat(cPDF(cadFn(true).concat(['⚠ Insulina y potasio son de alto riesgo: doble verificación antes de administrar. Ajuste al protocolo de su hospital.']),true)).concat([{k:'blank',l:['Elaboró','Firma']},SRC]); },'INDICACIONES MÉDICAS');
       go('PDF: hoja de enfermería','enfermeria','CAD · hoja de enfermería',(d,C)=>hdr(d).concat([
         {k:'box',hl:1,t:'1.ª vía periférica: soluciones (sistema de 2 bolsas)',l:[bagA(C),bagB(C),'Las dos bolsas van por la misma vía (conexión en Y); el goteo de cada una se ajusta con la tabla.']},
         {k:'tbl',cap:'Goteo según la glucometría capilar · total '+fmt(C.rate)+' mL/h (sumando las 2 bolsas)',head:['Glucemia (mg/dL)','Bolsa A mL/h','Bolsa B mL/h','Glucosa'],rows:C.dist,small:true},
@@ -6196,7 +6228,7 @@ function renderCalc(){
           const D=SHEETS.reduce((acc,sh,i)=>acc.concat(i?[{k:'newpage',title:sh.ttl+kg,sub:sh.sub}]:[],sh.mk(d,C)),[]);
           svDownload(D,'cad-hojas-'+d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate())+'.pdf',msg,SHEETS[0].ttl+kg,{brand:1,sub:SHEETS[0].sub}); }); }
       b.appendChild(bx); b.appendChild(msg); }
-    srcLine(b,'ISPAD 2022 (Glaser N et al., Pediatr Diabetes 2022;23:835-56) y Harriet Lane 2027, eFig. 10.1.');
+    srcLine(b,'ISPAD 2026 (Glaser N et al., Horm Res Paediatr 2026, doi:10.1159/hrp/adaag078) y Harriet Lane 2027, eFig. 10.1.');
     srcLine(b,'tabla de reparto de las 2 bolsas según la glucemia: Two-bag system, Hurley Medical Center, Glob Pediatr Health 2021 (doi:10.1177/2333794X21991532). Ajústela al protocolo de su hospital.',1); }
 
   // Transfusiones
@@ -6291,7 +6323,7 @@ function renderCalc(){
       return L; }); }
   labCards(g,P); labRefCard(g); vacCard(g,P);
 
-  h.appendChild(el('p','src','Fuentes: Harriet Lane Handbook 2027 (cap. 1 urgencias y gases, cap. 2 quemaduras, cap. 10 CAD, cap. 11 líquidos, electrolitos y ácido-base, cap. 19 FENa y TFG, tabla de reanimación), PALS 2023 (choque, hemoderivados) e ISPAD 2022 (gravedad de CAD). Lund-Browder modificada: HL 2027, fig. 2.4. Galveston: uso habitual.'));
+  h.appendChild(el('p','src','Fuentes: Harriet Lane Handbook 2027 (cap. 1 urgencias y gases, cap. 2 quemaduras, cap. 10 CAD, cap. 11 líquidos, electrolitos y ácido-base, cap. 19 FENa y TFG, tabla de reanimación), PALS 2023 (choque, hemoderivados) e ISPAD 2026 (CAD y estado hiperosmolar). Lund-Browder modificada: HL 2027, fig. 2.4. Galveston: uso habitual.'));
   h.appendChild(el('p','src out','⚠ Herramienta de apoyo: verificar con el protocolo de su unidad.'));
 }
 
